@@ -10,7 +10,7 @@ PyYAML==6.0.3
 
 # Root certificates. Python installed from python.org ships without them on
 # macOS, which turns every HTTPS call into an opaque CERTIFICATE_VERIFY_FAILED.
-certifi==2026.10.23
+certifi==2026.11.20
 
 # Postgres. Optional at runtime: with no database reachable the store falls
 # back to append-only files and says so. Installed by default because the
