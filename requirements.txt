@@ -6,7 +6,7 @@
 # /service/gate imports nothing from this list. It is stdlib only, by rule.
 
 # Rule packs. The gate is plain code; everything national is YAML.
-PyYAML==6.0.3
+PyYAML==6.0.4
 
 # Root certificates. Python installed from python.org ships without them on
 # macOS, which turns every HTTPS call into an opaque CERTIFICATE_VERIFY_FAILED.
